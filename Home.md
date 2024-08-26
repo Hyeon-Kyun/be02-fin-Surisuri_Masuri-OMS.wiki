@@ -8,7 +8,7 @@
 <br>
 
 ## 🔗 [가맹점 홈페이지 바로가기](http://www.surisurimasuri.kro.kr/)
-## 🔗 [본사 홈페이지 바로가기]((http://www.surisuriadmin.kro.kr/)
+## 🔗 [본사 홈페이지 바로가기](http://www.surisuriadmin.kro.kr/)
 
 <br>
 <br>
