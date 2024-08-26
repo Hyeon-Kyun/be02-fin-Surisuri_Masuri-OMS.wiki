@@ -42,7 +42,7 @@
 <br>
 <br>
 
-### 🔥 기능 개선 이후 [바로가기](https://github.com/Hyeon-Kyun/be02-fin-Surisuri_Masuri-OMS/wiki/7.-기능-개선-이후) 
+### 🔥 기능 개선 이후 [바로가기](https://github.com/Hyeon-Kyun/be02-fin-Surisuri_Masuri-OMS/wiki/7.-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EC%84%A0-%EC%9D%B4%ED%9B%84) 
 
 ---
 
