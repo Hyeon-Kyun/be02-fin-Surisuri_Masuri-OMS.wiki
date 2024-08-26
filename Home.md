@@ -2,13 +2,19 @@
     <img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=FFDC00&text=GIGA%20COFFEE&textBg=false&animation=fadeIn&fontColor=452613&fontSize=80&reversal=false&desc=기억%20속,%20가장%20맛있었던%20한%20모금&descAlignY=80" alt="GIGA COFFEE">
 </div>
 
+---
+
 <br>
 <br>
+
 ## 🔗 [가맹점 홈페이지 바로가기](http://www.surisurimasuri.kro.kr/)
 ## 🔗 [본사 홈페이지 바로가기]((http://www.surisuriadmin.kro.kr/)
+
 <br>
 <br>
 <br>
+
+---
 
 ### 📄 1. Project Information [바로가기](https://github.com/Hyeon-Kyun/be02-fin-Surisuri_Masuri-OMS/wiki/1.-Project-Information)  
 
